@@ -1,6 +1,6 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=06179C&height=180&section=header&text=Igor+Bandeira+de+Souza&fontSize=30&fontColor=fff&animation=twinkling&fontAlignY=35"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?color=74B6F7&size=35&center=true&vCenter=true&width=1000&lines=HELLO,+WORLD...;I'm+22+years+old;I+am+Postgraduated+in+Applied+Computing+at+IFSP;Be+Welcome+to+my+Profile!+:%29)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?color=74B6F7&size=35&center=true&vCenter=true&width=1000&lines=HELLO,+WORLD...;I'm+23+years+old;I+am+Postgraduated+in+Applied+Computing+at+IFSP;Be+Welcome+to+my+Profile!+:%29)](https://git.io/typing-svg)
 
 <div align="center">
   <img height="165" src="./profile/stats.svg" alt="Igor Bandeira de Souza's GitHub stats" />
