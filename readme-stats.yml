@@ -1,0 +1,78 @@
+# Gera os cards do README dentro do próprio repositório, sem depender de
+# github-readme-stats.vercel.app (descontinuado) nem de outros servidores públicos.
+name: Update README stats
+
+on:
+  schedule:
+    - cron: "17 6 * * *" # todo dia, ~03:17 no horário de Brasília
+  workflow_dispatch: # botão "Run workflow" na aba Actions
+  push:
+    paths:
+      - ".github/workflows/readme-stats.yml"
+      - "scripts/**"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: readme-stats
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      # Opcional: crie o secret GH_STATS_TOKEN (PAT classic com escopos "repo" e "read:user")
+      # para contar commits/linguagens de repositórios privados. Sem ele, usa o token padrão.
+      STATS_TOKEN: ${{ secrets.GH_STATS_TOKEN || secrets.GITHUB_TOKEN }}
+
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Stats card
+        continue-on-error: true # se falhar, mantém o card do dia anterior
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: "username=IgorBandeira&show_icons=true&count_private=true&hide_border=true&title_color=74B6F7&icon_color=74B6F7&text_color=ffffff&bg_color=0d1117"
+          path: profile/stats.svg
+          token: ${{ env.STATS_TOKEN }}
+          fail_on_error: true
+
+      - name: Top languages card
+        continue-on-error: true
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: "username=IgorBandeira&hide=css,html&langs_count=5&layout=compact&hide_border=true&title_color=74B6F7&text_color=74B6F7&bg_color=0d1117"
+          path: profile/top-langs.svg
+          token: ${{ env.STATS_TOKEN }}
+          fail_on_error: true
+
+      - name: Activity graph
+        continue-on-error: true
+        run: python3 scripts/activity_graph.py --user IgorBandeira --out profile/activity-graph.svg
+        env:
+          GITHUB_TOKEN: ${{ env.STATS_TOKEN }}
+
+      - name: Snake
+        continue-on-error: true
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: IgorBandeira
+          outputs: |
+            profile/snake.svg?palette=github-dark&color_snake=#74B6F7
+
+      - name: Commit cards
+        run: |
+          mkdir -p profile
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile
+          if git diff --cached --quiet; then
+            echo "Nenhuma alteração nos cards."
+            exit 0
+          fi
+          git commit -m "chore: update README stats"
+          git push

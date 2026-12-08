@@ -1,22 +1,21 @@
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=06179C&height=180&section=header&text=Igor+Bandeira+de+Souza&fontSize=30&fontColor=fff&animation=twinkling&fontAlignY=35"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=06179C&height=180&section=header&text=Igor+Bandeira+de+Souza&fontSize=30&fontColor=fff&animation=twinkling&fontAlignY=35"/>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=74B6F7&size=35&center=true&vCenter=true&width=1000&lines=HELLO,+WORLD...;I'm+22+years+old;I+am+Postgraduated+in+Applied+Computing+at+IFSP;Be+Welcome+to+my+Profile!+:%29)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?color=74B6F7&size=35&center=true&vCenter=true&width=1000&lines=HELLO,+WORLD...;I'm+22+years+old;I+am+Postgraduated+in+Applied+Computing+at+IFSP;Be+Welcome+to+my+Profile!+:%29)](https://git.io/typing-svg)
 
-<div align="center">  
-  <img width="49%" height="195px" src="https://github-readme-stats.vercel.app/api?username=IgorBandeira&show_icons=true&count_private=true&hide_border=true&title_color=74B6F7D&icon_color=74B6F7&text_color=fff&bg_color=0d1117" alt="Igor Bandeira de Souza github stats" />
-
-  <img height="40%" height="195px" width="35%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IgorBandeira&&hide=css,html&langs_count=5&layout=compact&hide_border=true&title_color=74B6F7D&text_color=74B6F7&bg_color=0d1117" />
+<div align="center">
+  <img height="165" src="./profile/stats.svg" alt="Igor Bandeira de Souza's GitHub stats" />
+  <img height="165" src="./profile/top-langs.svg" alt="Igor Bandeira de Souza's top languages" />
 </div>
 
-[![IgorBandeira's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=IgorBandeira&theme=gotham&hide_border=true&area=true&color=0078FF)](https://github.com/ashutosh00710/github-readme-activity-graph)
+<img width="100%" src="./profile/activity-graph.svg" alt="IgorBandeira's GitHub activity graph" />
 
-![](https://raw.githubusercontent.com/CompetitiveLin/Snake-in-Contribution-Grid/output/github-contribution-grid-snake.svg)
+<img width="100%" src="./profile/snake.svg" alt="Snake eating IgorBandeira's contribution grid" />
 
-<div align="center">  
-  <a href="https://www.linkedin.com/in/igorbandeirasouza/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
-    <a href = "mailto:igorbandeirasouza03@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank">
+<div align="center">
+  <a href="https://www.linkedin.com/in/igorbandeirasouza/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:igorbandeirasouza03@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
 </div>
-  
+
 ### Main skills:
 ![C#](https://img.shields.io/badge/-C%23-0D1117?style=for-the-badge&logo=c-sharp&logoColor=239120&labelColor=0D1117)&nbsp;
 ![Python](https://img.shields.io/badge/-python-0D1117?style=for-the-badge&logo=python&logoColor=3776AB&labelColor=0D1117)&nbsp;
@@ -44,7 +43,7 @@
 ![Jenkins](https://img.shields.io/badge/-Jenkins-0D1117?style=for-the-badge&logo=jenkins&logoColor=D24939&labelColor=0D1117)&nbsp;
 ![Docker](https://img.shields.io/badge/-Docker-0D1117?style=for-the-badge&logo=docker&logoColor=2496ED&labelColor=0D1117)&nbsp;
 ![Git](https://img.shields.io/badge/-Git-0D1117?style=for-the-badge&logo=git&logoColor=F05032&labelColor=0D1117)&nbsp;
-![Figma](https://img.shields.io/badge/-Figma-0D1117?style=for-the-badge&logo=figma&logoColor=F24E1E&labelColor=0D1117)
+![Figma](https://img.shields.io/badge/-Figma-0D1117?style=for-the-badge&logo=figma&logoColor=F24E1E&labelColor=0D1117)&nbsp;
 ![Visual Studio Code](https://img.shields.io/badge/-Visual%20Studio%20Code-0D1117?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC&labelColor=0D1117)&nbsp;
 ![Visual Studio](https://img.shields.io/badge/-Visual%20Studio-0D1117?style=for-the-badge&logo=visualstudio&logoColor=5C2D91&labelColor=0D1117)&nbsp;
 ![Azure DevOps](https://img.shields.io/badge/-Azure%20DevOps-0D1117?style=for-the-badge&logo=azuredevops&logoColor=0078D7&labelColor=0D1117)&nbsp;
@@ -54,4 +53,4 @@
 ![Windows](https://img.shields.io/badge/-Windows-0D1117?style=for-the-badge&logo=windows&logoColor=0078D6&labelColor=0D1117)&nbsp;
 ![Linux](https://img.shields.io/badge/-linux-0D1117?style=for-the-badge&logo=linux&logoColor=FCC624&labelColor=0D1117)&nbsp;
 
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=06179C&height=120&section=footer"/>\*\*\*\*
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=06179C&height=120&section=footer"/>
